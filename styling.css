@@ -1,0 +1,31 @@
+body{
+    background-image: url(ChatGPT\ Image\ Aug\ 18\,\ 2026\,\ 08_34_02\ PM.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+#p1{
+    text-align: center;
+}
+#H1{
+    text-align: center;
+}
+#j1{
+    text-align: center;
+}
+#imag1{
+    display:block;
+    margin : 0 auto;
+}
+#aud1{
+    display: block;
+    margin: auto;
+}
+#f1{
+    text-align: center;
+}
+#an1{
+    display: block;
+    text-align: center;
+    margin-top: 10 px;
+}
